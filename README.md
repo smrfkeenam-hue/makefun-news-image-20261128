@@ -2,7 +2,7 @@
 
 [![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![make.fun rank](https://make.fun/badge/news-image-20261128/smrfkeenam-hue/makefun-news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
-[![make.fun reward](https://make.fun/badge/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![make.fun reward](https://make.fun/badge/news-image-20261128/smrfkeenam-hue/makefun-news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
 A newspaper-style front page summing up Saturday 28 November 2026 in one
 image: six verified stories from six fields across five regions — a school
